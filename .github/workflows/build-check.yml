@@ -44,14 +44,22 @@ jobs:
           ccache --show-stats
 
       - name: Clone repository
-        env:
-          HEAD_REF: ${{ github.event.pull_request.head.ref || github.ref_name }}
-          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
+        shell: sh
         run: |
           cd ~
           git config --global user.email "actions@github.com"
           git config --global user.name "GitHub Actions"
-          git clone -b "$HEAD_REF" --depth 1 "https://github.com/${HEAD_REPO}.git" mesa-for-android-container
+
+          git clone --no-checkout --depth 1 \
+            "https://github.com/${GITHUB_REPOSITORY}.git" \
+            mesa-for-android-container
+
+          cd ~/mesa-for-android-container
+          git fetch --depth=1 origin "${GITHUB_REF}"
+          git checkout --detach FETCH_HEAD
+
+          echo "Checked out commit:"
+          git log -1 --oneline
           
       - name: Set release name suffix
         shell: bash
