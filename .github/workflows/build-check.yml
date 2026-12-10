@@ -70,7 +70,7 @@ jobs:
           meson setup build/ \
             --prefix=/usr \
             -Dplatforms=x11,wayland \
-            -Dgallium-drivers=freedreno,zink,virgl,llvmpipe \
+            -Dgallium-drivers=freedreno,zink,virgl,softpipe,llvmpipe \
             -Dgallium-va=enabled \
             -Dtermux-va-bridge=enabled \
             -Dtermux-va-wayland-shim=enabled \
@@ -176,7 +176,7 @@ jobs:
           meson setup build/ \
             --prefix=/usr \
             -Dplatforms=x11,wayland \
-            -Dgallium-drivers=freedreno,zink,virgl,llvmpipe \
+            -Dgallium-drivers=freedreno,zink,virgl,softpipe,llvmpipe \
             -Dgallium-va=enabled \
             -Dtermux-va-bridge=enabled \
             -Dtermux-va-wayland-shim=enabled \
@@ -280,7 +280,7 @@ jobs:
           meson setup build/ \
             --prefix=/usr \
             -Dplatforms=x11,wayland \
-            -Dgallium-drivers=freedreno,zink,virgl,llvmpipe \
+            -Dgallium-drivers=freedreno,zink,virgl,softpipe,llvmpipe \
             -Dgallium-va=enabled \
             -Dtermux-va-bridge=enabled \
             -Dtermux-va-wayland-shim=enabled \
@@ -392,7 +392,7 @@ jobs:
           meson setup build/ \
             --prefix=/usr \
             -Dplatforms=x11,wayland \
-            -Dgallium-drivers=freedreno,zink,virgl,llvmpipe \
+            -Dgallium-drivers=freedreno,zink,virgl,softpipe,llvmpipe \
             -Dgallium-va=enabled \
             -Dtermux-va-bridge=enabled \
             -Dtermux-va-wayland-shim=enabled \
@@ -502,7 +502,7 @@ jobs:
           meson setup build/ \
             --prefix=/usr \
             -Dplatforms=x11,wayland \
-            -Dgallium-drivers=freedreno,zink,virgl,llvmpipe \
+            -Dgallium-drivers=freedreno,zink,virgl,softpipe,llvmpipe \
             -Dgallium-va=enabled \
             -Dtermux-va-bridge=enabled \
             -Dtermux-va-wayland-shim=enabled \
@@ -624,7 +624,7 @@ jobs:
           meson setup build/ \
             --prefix=/usr \
             -Dplatforms=x11,wayland \
-            -Dgallium-drivers=freedreno,zink,virgl,llvmpipe \
+            -Dgallium-drivers=freedreno,zink,virgl,softpipe,llvmpipe \
             -Dgallium-va=enabled \
             -Dtermux-va-bridge=enabled \
             -Dtermux-va-wayland-shim=enabled \
@@ -731,7 +731,7 @@ jobs:
           meson setup build/ \
             --prefix=/usr \
             -Dplatforms=x11,wayland \
-            -Dgallium-drivers=freedreno,zink,virgl,llvmpipe \
+            -Dgallium-drivers=freedreno,zink,virgl,softpipe,llvmpipe \
             -Dgallium-va=enabled \
             -Dtermux-va-bridge=enabled \
             -Dtermux-va-wayland-shim=enabled \
@@ -838,7 +838,7 @@ jobs:
           meson setup build/ \
             --prefix=/usr \
             -Dplatforms=x11,wayland \
-            -Dgallium-drivers=freedreno,zink,virgl,llvmpipe \
+            -Dgallium-drivers=freedreno,zink,virgl,softpipe,llvmpipe \
             -Dgallium-va=enabled \
             -Dtermux-va-bridge=enabled \
             -Dtermux-va-wayland-shim=enabled \
@@ -945,7 +945,7 @@ jobs:
           meson setup build/ \
             --prefix=/usr \
             -Dplatforms=x11,wayland \
-            -Dgallium-drivers=freedreno,zink,virgl,llvmpipe \
+            -Dgallium-drivers=freedreno,zink,virgl,softpipe,llvmpipe \
             -Dgallium-va=enabled \
             -Dtermux-va-bridge=enabled \
             -Dtermux-va-wayland-shim=enabled \
@@ -1065,7 +1065,7 @@ jobs:
           meson setup build/ \
             --prefix=/usr \
             -Dplatforms=x11,wayland \
-            -Dgallium-drivers=freedreno,zink,virgl,llvmpipe \
+            -Dgallium-drivers=freedreno,zink,virgl,softpipe,llvmpipe \
             -Dgallium-va=enabled \
             -Dtermux-va-bridge=enabled \
             -Dtermux-va-wayland-shim=enabled \
@@ -1173,7 +1173,7 @@ jobs:
               meson setup build/ \
                 --prefix=/usr \
                 -Dplatforms=x11,wayland \
-                -Dgallium-drivers=freedreno,zink,virgl,llvmpipe \
+                -Dgallium-drivers=freedreno,zink,virgl,softpipe,llvmpipe \
                 -Dgallium-va=enabled \
                 -Dtermux-va-bridge=enabled \
                 -Dtermux-va-wayland-shim=enabled \
@@ -1279,7 +1279,7 @@ jobs:
               meson setup build/ \
                 --prefix=/usr \
                 -Dplatforms=x11,wayland \
-                -Dgallium-drivers=freedreno,zink,virgl,llvmpipe \
+                -Dgallium-drivers=freedreno,zink,virgl,softpipe,llvmpipe \
                 -Dgallium-va=enabled \
                 -Dtermux-va-bridge=enabled \
                 -Dtermux-va-wayland-shim=enabled \
@@ -1383,7 +1383,7 @@ jobs:
             --prefix=/usr \
             --libdir=lib64 \
             -Dplatforms=x11,wayland \
-            -Dgallium-drivers=freedreno,zink,virgl,llvmpipe \
+            -Dgallium-drivers=freedreno,zink,virgl,softpipe,llvmpipe \
             -Dgallium-va=enabled \
             -Dtermux-va-bridge=enabled \
             -Dtermux-va-wayland-shim=enabled \
@@ -1490,7 +1490,7 @@ jobs:
           meson setup build/ \
             --prefix=/usr \
             -Dplatforms=x11,wayland \
-            -Dgallium-drivers=freedreno,zink,virgl,llvmpipe \
+            -Dgallium-drivers=freedreno,zink,virgl,softpipe,llvmpipe \
             -Dgallium-va=enabled \
             -Dtermux-va-bridge=enabled \
             -Dtermux-va-wayland-shim=enabled \
@@ -1595,7 +1595,7 @@ jobs:
           meson setup build/ \
             --prefix=/usr \
             -Dplatforms=x11,wayland \
-            -Dgallium-drivers=freedreno,zink,virgl,llvmpipe \
+            -Dgallium-drivers=freedreno,zink,virgl,softpipe,llvmpipe \
             -Dgallium-va=enabled \
             -Dtermux-va-bridge=enabled \
             -Dtermux-va-wayland-shim=enabled \
@@ -1701,7 +1701,7 @@ jobs:
           text = replace(text, r'  mesonFlags = \[', '  mesonBuildType = "release";\n\n  mesonFlags = [')
           flags = [
               "-Dplatforms=x11,wayland",
-              "-Dgallium-drivers=freedreno,zink,virgl,llvmpipe",
+              "-Dgallium-drivers=freedreno,zink,virgl,softpipe,llvmpipe",
               "-Dgallium-va=enabled",
               "-Dtermux-va-bridge=enabled",
               "-Dtermux-va-wayland-shim=enabled",
@@ -1941,7 +1941,7 @@ jobs:
           meson setup build/ \
             --prefix=/usr \
             -Dplatforms=x11,wayland \
-            -Dgallium-drivers=freedreno,zink,virgl,llvmpipe \
+            -Dgallium-drivers=freedreno,zink,virgl,softpipe,llvmpipe \
             -Dgallium-va=enabled \
             -Dtermux-va-bridge=enabled \
             -Dtermux-va-wayland-shim=enabled \
